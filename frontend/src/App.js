@@ -7,7 +7,6 @@ function App() {
   const [selectedFile, setSelectedFile] = useState(null);
   const [analysisResult, setAnalysisResult] = useState(null);
   const [isAnalyzing, setIsAnalyzing] = useState(false);
-  const [djokovic, setDjokovic] = useState(null);
   const fileInputRef = useRef(null);
 
   // Load Djokovic baseline on component mount
