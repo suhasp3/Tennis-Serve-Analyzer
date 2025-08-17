@@ -161,7 +161,7 @@ class TennisServeAnalyzer:
             "knee_angles": knees,
             "elbow_angles": elbows,
             "hip_shoulder_sep": seps,
-            "wrist_height": wrist_y.tolist(),
+            "wrist_height": wrist_y,
             "key_events": key_events,
             "phases": phases,
             "metrics": metrics,
