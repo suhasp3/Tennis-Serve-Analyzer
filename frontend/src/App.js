@@ -16,7 +16,7 @@ function App() {
         const response = await fetch(`${API_BASE_URL}/api/djokovic-baseline`);
         if (response.ok) {
           const data = await response.json();
-          setDjokovic(data.baseline);
+          console.log('Djokovic baseline loaded:', data.baseline);
         }
       } catch (error) {
         console.error('Failed to load baseline:', error);
