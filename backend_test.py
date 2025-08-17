@@ -12,7 +12,7 @@ from pathlib import Path
 from datetime import datetime
 
 class TennisServeAPITester:
-    def __init__(self, base_url="https://cautious-cod-w9vgv49vr492p6xg-8001.app.github.dev"):
+    def __init__(self, base_url="http://localhost:8001"):
         self.base_url = base_url
         self.tests_run = 0
         self.tests_passed = 0
